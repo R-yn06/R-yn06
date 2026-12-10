@@ -65,4 +65,3 @@
 
 </details>
 
-<p align="center"><sub>Ryan Pierre · Everything hub generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=r-yn06">GitSkins</a></sub></p>
